@@ -11,11 +11,11 @@ I'm a sophomore majoring in CS at HUST 📖
 
 梦想成为编程高手/开源~~大佬~~贡献者/做独立游戏 ✨ 
 
-![](https://skillicons.dev/icons?i=python,go,c,cpp,typescript,docker)
+![](https://skillicons.dev/icons?i=python,go,typescript,c,cpp)
 
 # Hobbies
 - ~~逃课~~自学 🙇🏻
 - Rock/HipHop  看Livehouse 🎸
 - 阅读/写作 间歇性的 📚
 - 装机/修电脑 一些能折腾的东西 🧑🏻‍🔧
-- ~~游戏~~ 电子ED中 🎮
+- ~~游戏~~ ~~电子ED中~~ GTA6 11.19 🚀 
