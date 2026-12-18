@@ -11,7 +11,7 @@ I'm a sophomore majoring in CS at HUST 📖
 
 梦想成为编程高手/开源~~大佬~~贡献者/做独立游戏 ✨ 
 
-![](https://skillicons.dev/icons?i=python,go,typescript,c,cpp)
+![](https://skillicons.dev/icons?i=c,cpp,python,go,typescript)
 
 # Hobbies
 - ~~逃课~~自学 🙇🏻
